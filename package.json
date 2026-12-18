@@ -137,7 +137,6 @@
 				{
 					"target": "AppImage",
 					"arch": [
-						"arm64",
 						"x64"
 					]
 				}
